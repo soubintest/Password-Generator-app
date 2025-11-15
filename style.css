@@ -1,0 +1,72 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+.copy-btn{
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    color: white;
+    background-color: #2c0cba;
+    border:none;
+    font-size:20px ;
+    border:3px solid lightgray;
+    border-radius: 10px;
+}
+.container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 600px;
+    flex-direction: column;
+    background-color:black;
+    border: 5px solid lightgoldenrodyellow;
+    border-radius: 1px;
+}
+.result{
+    margin: 10px 0;
+}
+.pass-display{
+    width: 250px;
+    padding: 10px;
+    font-size: 20px;
+}
+.setting{
+    width: 300px;
+    margin: 30px 0;
+}
+#slider-input{
+    width:135px;
+    margin:0 15px;
+}
+.slider{
+    display:flex;
+    margin: 30px 0;
+}
+.checkbox{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 80px;
+    margin: 10px 0;
+}
+
+
+
+.generate-btn{
+    padding: 10px 100px;
+    margin: 20px 0;
+    background: #6e4ff8;
+    font-weight: bold;
+    border:3px solid lightgray;
+    border-radius: 30px;
+}
