@@ -1,3 +1,4 @@
+// By Min
 //password display
 const passwordDisplay = document.querySelector('.pass-display');
 //slider
